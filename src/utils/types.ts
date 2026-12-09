@@ -1,7 +1,7 @@
-import { gameMapKey, imageMapKey } from "./imageMap";
+import { gameMapKey, imageMapKey, videoMapKey } from "./imageMap";
 
 export interface Feature {
-	id: imageMapKey;
+	id: imageMapKey | videoMapKey;
 	title: string;
 	description: string;
 }
