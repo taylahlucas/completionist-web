@@ -8,7 +8,7 @@ import WebView from "../components/WebView";
 const IndexPage: React.FC<PageProps> = () => (
 	<WebView
 		heading="Welcome to"
-		title="Completionist."
+		title="Completionst."
 		subtitle="A simple way to track your gaming progress."
 		availableGames={availableGames}
 		features={features}
@@ -19,7 +19,7 @@ export default IndexPage;
 
 export const Head: HeadFC = () => (
 	<>
-		<title>Completionist</title>
+		<title>Completionst</title>
 		<link rel="icon" href={appIcon} type="image/png" />
 		<meta name="description" content="A simple way to track your gaming progress." />
 		<meta name="theme-color" content="#17171D" />
