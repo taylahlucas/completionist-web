@@ -38,6 +38,6 @@ export const features: Feature[] = [
 	{
 		id: 'change-settings',
 		title: 'Customizable Tracking',
-		description: 'Customize what counts towards your Completionst goal!'
+		description: 'Customize what counts towards your Completionist goal!'
 	}
 ]

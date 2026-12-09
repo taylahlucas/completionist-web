@@ -10,13 +10,13 @@ const NotFoundPage: React.FC<PageProps> = () => {
 				<span className="wordmark" style={{ justifyContent: "center" }}>
 					<img className="logo-mark" src={appIcon} alt="" width={32} height={32} />
 					<span>
-						Completionst<span className="dot">.</span>
+						Completionist<span className="dot">.</span>
 					</span>
 				</span>
 				<h1>Page not found</h1>
 				<p>That page isn’t part of the journey.</p>
 				<Link className="text-link" to="/">
-					Back to Completionst
+					Back to Completionist
 				</Link>
 			</div>
 		</main>
@@ -27,8 +27,8 @@ export default NotFoundPage;
 
 export const Head: HeadFC = () => (
 	<>
-		<title>Page not found · Completionst</title>
-		<link rel="icon" href={appIcon} type="image/png" />
+		<title>Page not found · Completionist</title>
+		<link rel="icon" href="/favicon.png" type="image/png" />
 		<link rel="preconnect" href="https://fonts.googleapis.com" />
 		<link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
 		<link

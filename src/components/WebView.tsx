@@ -87,7 +87,7 @@ const Wordmark = ({ linked = false }: { linked?: boolean }) => {
     <>
       <img className="logo-mark" src={appIcon} alt="" width={32} height={32} />
       <span>
-        Completionst<span className="dot">.</span>
+        Completionist<span className="dot">.</span>
       </span>
     </>
   );
@@ -293,7 +293,7 @@ const WebView = ({
 
       <div className="hero-stage">
         <div className="device">
-          <img src={trackGames} alt="Quest list inside the Completionst app" />
+          <img src={trackGames} alt="Quest list inside the Completionist app" />
         </div>
         <aside className="float-card" aria-label="Achievements progress">
           <div className="achieve-ring">
