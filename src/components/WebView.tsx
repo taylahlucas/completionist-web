@@ -395,8 +395,15 @@ const WebView = ({
     </section>
 
     <footer className="footer">
-      <Wordmark />
-      <p>Track quests, collectables, locations, and more.</p>
+      <div className="footer-brand">
+        <Wordmark />
+        <p>Track quests, collectables, locations, and more.</p>
+      </div>
+      <p className="footer-legal">
+        © 2025{" "}
+        <a href="https://www.ttechdesignsltd.co/">TTech Designs Ltd.</a> All
+        rights reserved.
+      </p>
     </footer>
   </main>
 );
