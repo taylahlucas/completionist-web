@@ -3,11 +3,8 @@ import "../assets/global.css";
 import ImageDescription from "../components/ImageDescription";
 import { gameImageMap, gameMapKey } from "../utils/imageMap";
 import { gameNames } from "../utils/constants";
-import Button from "../components/Button";
-import appIcon from "../assets/images/app-icon.png";
-import appStoreFilled from "../assets/images/app-store-filled.png";
-import googlePlayFilled from "../assets/images/google-play-filled.png";
 import trackGames from "../assets/images/track-games.png";
+import { SiteFooter, SiteHeader, StoreButtons } from "./SiteChrome";
 import { PageViewProps } from "../utils/types";
 
 const achievementCategories = [
@@ -82,27 +79,6 @@ const AchievementIcon = ({
   );
 };
 
-const Wordmark = ({ linked = false }: { linked?: boolean }) => {
-  const content = (
-    <>
-      <img className="logo-mark" src={appIcon} alt="" width={32} height={32} />
-      <span>
-        Completionist<span className="dot">.</span>
-      </span>
-    </>
-  );
-
-  if (linked) {
-    return (
-      <a className="wordmark" href="#top">
-        {content}
-      </a>
-    );
-  }
-
-  return <span className="wordmark">{content}</span>;
-};
-
 const contactEmail = "admin@completionist.co";
 const contactReasons = ["Request a game", "Report a problem"] as const;
 
@@ -150,27 +126,6 @@ const ContactForm = () => {
     </form>
   );
 };
-
-const StoreButtons = ({ compact = false }: { compact?: boolean }) => (
-  <>
-    <Button
-      title="App Store"
-      icon={appStoreFilled}
-      variant="primary"
-      compact={compact}
-      disabled
-      note="Coming soon"
-    />
-    <Button
-      title="Google Play"
-      icon={googlePlayFilled}
-      variant="secondary"
-      compact={compact}
-      disabled
-      note="Coming soon"
-    />
-  </>
-);
 
 const GameScroller = ({ games }: { games: gameMapKey[] }) => {
   const gridRef = React.useRef<HTMLDivElement>(null);
@@ -265,17 +220,7 @@ const WebView = ({
   features,
 }: PageViewProps) => (
   <main className="page" id="top">
-    <header className="nav">
-      <Wordmark linked />
-      <nav className="nav-links" aria-label="Page">
-        <a href="#games">Games</a>
-        <a href="#features">Features</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div className="nav-actions">
-        <StoreButtons compact />
-      </div>
-    </header>
+    <SiteHeader />
 
     <section className="hero">
       <div>
@@ -394,17 +339,7 @@ const WebView = ({
       </div>
     </section>
 
-    <footer className="footer">
-      <div className="footer-brand">
-        <Wordmark />
-        <p>Track quests, collectables, locations, and more.</p>
-      </div>
-      <p className="footer-legal">
-        © 2025{" "}
-        <a href="https://www.ttechdesignsltd.co/">TTech Designs Ltd.</a> All
-        rights reserved.
-      </p>
-    </footer>
+    <SiteFooter />
   </main>
 );
 
