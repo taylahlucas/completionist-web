@@ -14,209 +14,535 @@ const PrivacyPage: React.FC<PageProps> = () => (
 				Privacy Policy<span className="dot">.</span>
 			</h1>
 			<p className="policy-meta">
-				<span>Effective date: 11 December 2026</span>
-				<span>Operator: TTECH DESIGNS LTD (“we”, “us”)</span>
+				<span>Effective date: 23 December 2026</span>
+				<span>Last updated: 23 December 2026</span>
+				<span>Operator: TTECH DESIGNS LTD (“we”, “us”, or “our”)</span>
+			</p>
+
+			<h2>1. Introduction</h2>
+			<p>
+				Completionist is a mobile application that helps users track their progress
+				through video games, including quests, collectables, locations and other
+				completion objectives.
 			</p>
 			<p>
-				Completionist is a mobile app for tracking your progress through games:
-				quests, collectables, locations, and other completion items. This policy
-				explains what information the app handles, why, and the choices you have.
+				This Privacy Policy explains what personal information we collect, how we
+				use it, who we share it with, how we protect it, and the choices available
+				to you.
+			</p>
+			<p>
+				Completionist is developed and operated by TTECH DESIGNS LTD, which is
+				responsible for determining how your personal information is processed.
+			</p>
+			<p>
+				By using Completionist, you acknowledge that your information will be
+				handled as described in this Privacy Policy.
 			</p>
 
-			<h2>Information we collect</h2>
+			<h2>2. Information We Collect</h2>
 
-			<h3>Account</h3>
-			<p>When you create an account we collect:</p>
+			<h3>2.1 Account Information</h3>
+			<p>When you create a Completionist account, we collect:</p>
 			<ul>
-				<li>a username you choose</li>
-				<li>your email address</li>
-				<li>a password, if you sign up with email rather than Google</li>
-				<li>a user id we assign to your account</li>
+				<li>Your chosen username.</li>
+				<li>Your email address.</li>
+				<li>Your password, if you register using email and password.</li>
+				<li>A unique user ID assigned to your account.</li>
 				<li>
-					whether you have finished signup steps such as choosing a username and a
-					first game
+					Account preferences and registration information, such as whether you
+					have completed initial setup.
 				</li>
 			</ul>
 			<p>
-				If you sign in with Google, we receive your email address and Google account
-				id from Google. We do not receive your Google password.
+				If you sign in using Google, we receive information such as your email
+				address and Google account ID. We do not receive your Google password.
 			</p>
 			<p>
-				To keep you signed in, the app stores an access token and your user id in
-				the device’s secure keychain. A copy of your account is also kept in app
-				storage on the device.
+				To maintain your login session, the app stores an access token and user ID
+				in your device&apos;s secure keychain. A local copy of certain account
+				information may also be stored on your device.
 			</p>
 
-			<h3>Game progress</h3>
+			<h3>2.2 Game Progress and Preferences</h3>
 			<p>
-				We store the games you use in Completionist and the items you mark complete
-				or incomplete, along with related settings for those games (for example
-				which sections you have turned on). We also store which games you opened
-				recently, on the device, so the list can be ordered that way.
+				We collect and store information relating to your use of Completionist,
+				including:
 			</p>
-
-			<h3>Language</h3>
-			<p>
-				The app reads your device language to choose the interface language. Your
-				account can also store a language preference, which we use when loading game
-				checklists.
-			</p>
-
-			<h3>Steam, if you choose to link it</h3>
-			<p>
-				Linking Steam is optional. If you add a Steam ID, we store that ID on your
-				account and request your public Steam profile and, where the game allows it,
-				your public achievement data. That can include your Steam display name,
-				persona name, profile image, country, profile level, and which achievements
-				are unlocked.
-			</p>
-			<p>
-				Steam only returns that data when your Steam privacy settings make it
-				public. You can remove the Steam ID from your account in the app.
-			</p>
-
-			<h3>Purchases</h3>
-			<p>
-				Games can be unlocked as one-time in-app purchases through the Apple App
-				Store or Google Play. The store processes the payment. We do not receive
-				your card or bank details.
-			</p>
-			<p>
-				We use RevenueCat to record which games your account has unlocked. When you
-				are signed in, RevenueCat is given your Completionist user id so a purchase
-				can be tied to your account and restored later. RevenueCat and the app
-				stores also receive the technical information they need to validate the
-				purchase, such as the store transaction and basic device information.
-			</p>
-
-			<h3>Messages you send us</h3>
-			<p>
-				You can send a request from inside the app, such as asking for a game to be
-				added. That message includes your email address, a subject, and whatever you
-				write. We also email you a verification code when you confirm an email
-				address or reset a password.
-			</p>
-
-			<h3>Guides opened in the app</h3>
-			<p>
-				Some checklist items open a web page, such as a game wiki, inside the app.
-				That site receives the information a browser normally sends, including your
-				IP address and device type. Those sites have their own privacy policies. We
-				do not control them.
-			</p>
-
-			<h2>How we use information</h2>
-			<p>We use this information to:</p>
 			<ul>
+				<li>Games added to your account.</li>
 				<li>
-					create and secure your account, including email verification and password
-					reset
+					Quests, collectables, locations and other checklist items marked as
+					complete or incomplete.
 				</li>
-				<li>save and show your completion progress</li>
-				<li>show Steam achievements you have chosen to link</li>
-				<li>unlock games you buy and restore those unlocks</li>
-				<li>reply to requests you send us</li>
-				<li>show the app in your language</li>
+				<li>Game completion percentages.</li>
+				<li>Your selected tracking categories and game preferences.</li>
+				<li>Language preferences.</li>
+				<li>Other settings required to provide the app&apos;s functionality.</li>
+			</ul>
+			<p>
+				Recently opened games may also be stored locally on your device to help
+				organise your game list.
+			</p>
+
+			<h3>2.3 Language Information</h3>
+			<p>
+				Completionist reads your device&apos;s language setting to display the
+				appropriate interface language.
+			</p>
+			<p>
+				Your account may also store your selected language preference, which is
+				used when loading game checklists.
+			</p>
+
+			<h3>2.4 Steam Integration (Optional)</h3>
+			<p>Steam integration is optional.</p>
+			<p>
+				If you choose to connect your Steam account, we collect and store the Steam
+				ID you provide.
+			</p>
+			<p>
+				We use this information to retrieve publicly available Steam profile
+				information and achievement data where supported.
+			</p>
+			<p>This information may include:</p>
+			<ul>
+				<li>Steam display name.</li>
+				<li>Profile name.</li>
+				<li>Profile image.</li>
+				<li>Country.</li>
+				<li>Steam profile level.</li>
+				<li>Game achievement information.</li>
+				<li>Which achievements have been unlocked.</li>
+			</ul>
+			<p>
+				Steam information is only retrieved where your Steam privacy settings allow
+				public access.
+			</p>
+			<p>You can disconnect Steam at any time through the app&apos;s settings.</p>
+
+			<h3>2.5 Purchases and In-App Unlocks</h3>
+			<p>
+				Completionist offers non-consumable in-app purchases that allow users to
+				unlock additional games and content.
+			</p>
+			<p>
+				Purchases are processed by the Apple App Store or Google Play, depending on
+				your device.
+			</p>
+			<p>
+				We do not collect or store your payment card numbers, bank details or other
+				direct payment credentials.
+			</p>
+			<p>
+				We use RevenueCat to manage purchase entitlements, associate purchases with
+				your Completionist account and support purchase restoration.
+			</p>
+			<p>RevenueCat may receive:</p>
+			<ul>
+				<li>Your Completionist user ID.</li>
+				<li>Purchase and transaction information.</li>
+				<li>Product identifiers.</li>
+				<li>Purchase and entitlement status.</li>
+				<li>Technical information required to validate and restore purchases.</li>
+			</ul>
+			<p>
+				Your purchase records may also be retained by Apple, Google and RevenueCat
+				under their respective privacy policies.
+			</p>
+			<p>
+				Deleting your Completionist account does not automatically remove purchase
+				records held by Apple or Google.
+			</p>
+
+			<h3>2.6 Messages and Support Requests</h3>
+			<p>
+				If you contact us through the app, for example to request that a game be
+				added, we may collect:
+			</p>
+			<ul>
+				<li>Your email address.</li>
+				<li>The subject of your message.</li>
+				<li>The content of your message.</li>
+				<li>Any additional information you choose to provide.</li>
+			</ul>
+			<p>
+				We also send emails containing verification codes or password reset
+				instructions when required.
+			</p>
+
+			<h3>2.7 Error Reporting and Diagnostics (Sentry)</h3>
+			<p>
+				We use Sentry to monitor application errors, diagnose technical problems
+				and improve the stability and performance of Completionist.
+			</p>
+			<p>
+				When an error occurs, Sentry may receive technical and diagnostic
+				information such as:
+			</p>
+			<ul>
+				<li>Error reports and stack traces.</li>
+				<li>App version and operating system information.</li>
+				<li>Device type and technical information.</li>
+				<li>The time an error occurred.</li>
+				<li>Diagnostic logs and application events.</li>
 				<li>
-					keep the app working, including diagnosing errors that occur while you use
-					it
+					User identifiers or other contextual information where included in the
+					error report.
 				</li>
 			</ul>
 			<p>
-				We do not use your information to sell ads, and the app does not include an
-				advertising or cross-app tracking SDK.
+				We use this information solely for troubleshooting, security monitoring and
+				improving the reliability of the application.
+			</p>
+			<p>
+				Sentry processes this information on our behalf in accordance with its own
+				privacy and data protection practices.
+			</p>
+			<p>We do not use Sentry for advertising or cross-app tracking.</p>
+
+			<h3>2.8 External Websites Opened from the App</h3>
+			<p>
+				Some checklist items may open external websites, such as game wikis or
+				reference guides, within the application.
+			</p>
+			<p>
+				When you visit these websites, their operators may receive standard
+				technical information, including your IP address, browser information and
+				device details.
+			</p>
+			<p>
+				These websites operate independently and are subject to their own privacy
+				policies.
+			</p>
+			<p>We do not control how external websites collect or use your information.</p>
+
+			<h2>3. How We Use Your Information</h2>
+			<p>We use the information collected to:</p>
+			<ul>
+				<li>Create, manage and secure your account.</li>
+				<li>Authenticate users and provide password recovery.</li>
+				<li>Save and synchronise game completion progress.</li>
+				<li>Display game checklists and achievement information.</li>
+				<li>Provide optional Steam integration.</li>
+				<li>Process and restore in-app purchases.</li>
+				<li>Respond to support requests and game suggestions.</li>
+				<li>Provide the correct language and application preferences.</li>
+				<li>Monitor application performance and diagnose technical errors.</li>
+				<li>Maintain, secure and improve Completionist.</li>
+				<li>Comply with applicable legal obligations.</li>
+			</ul>
+			<p>We do not sell your personal information.</p>
+			<p>
+				We do not use your personal information to create advertising profiles or
+				for cross-app advertising.
 			</p>
 
-			<h2>Who we share information with</h2>
-			<p>We share information only with the services that run the app:</p>
+			<h2>4. How We Share Your Information</h2>
+			<p>
+				We only share information with third-party services where necessary to
+				operate, maintain and improve Completionist.
+			</p>
+			<p>These services may include:</p>
 			<div className="policy-table-wrap">
 				<table>
 					<thead>
 						<tr>
 							<th>Service</th>
-							<th>What they receive</th>
-							<th>Why</th>
+							<th>Information shared</th>
+							<th>Purpose</th>
 						</tr>
 					</thead>
 					<tbody>
 						<tr>
-							<td>Our servers</td>
-							<td>Your account, progress, optional Steam ID, and messages you send</td>
-							<td>To store your data and operate Completionist</td>
+							<td>Our backend API</td>
+							<td>
+								Account information, game progress, preferences and optional Steam
+								information
+							</td>
+							<td>To operate Completionist and manage your account</td>
+						</tr>
+						<tr>
+							<td>Amazon Web Services (AWS)</td>
+							<td>Data stored in our DynamoDB database</td>
+							<td>Database hosting and storage</td>
 						</tr>
 						<tr>
 							<td>Google</td>
-							<td>Your sign-in, if you choose Google</td>
-							<td>To authenticate you</td>
+							<td>Authentication information when you choose Google sign-in</td>
+							<td>Account authentication</td>
 						</tr>
 						<tr>
 							<td>Valve (Steam)</td>
-							<td>The Steam ID you enter</td>
-							<td>To fetch the public profile and achievements you asked us to show</td>
+							<td>Steam ID you provide</td>
+							<td>Retrieving public profile and achievement information</td>
 						</tr>
 						<tr>
-							<td>Apple App Store or Google Play</td>
-							<td>The purchase you make</td>
-							<td>To take payment and provide a receipt</td>
+							<td>Apple App Store</td>
+							<td>Purchase and transaction information</td>
+							<td>Processing and managing purchases</td>
+						</tr>
+						<tr>
+							<td>Google Play</td>
+							<td>Purchase and transaction information</td>
+							<td>Processing and managing purchases</td>
 						</tr>
 						<tr>
 							<td>RevenueCat</td>
-							<td>Your Completionist user id and purchase status</td>
-							<td>To unlock and restore purchased games</td>
+							<td>Completionist user ID and purchase information</td>
+							<td>Managing purchase entitlements and restoration</td>
+						</tr>
+						<tr>
+							<td>Sentry</td>
+							<td>Technical diagnostics and error reports</td>
+							<td>Error monitoring and troubleshooting</td>
 						</tr>
 						<tr>
 							<td>Our email provider</td>
-							<td>Your email address and the content of verification or request emails</td>
-							<td>To deliver those emails</td>
-						</tr>
-						<tr>
-							<td>Sites opened from a checklist item</td>
-							<td>Standard browser request data</td>
-							<td>Because you opened that page</td>
+							<td>Email address and email content</td>
+							<td>Verification, password recovery and communications</td>
 						</tr>
 					</tbody>
 				</table>
 			</div>
 			<p>
-				We do not sell personal information. We do not share it with data brokers or
-				for cross-context advertising.
+				We may also disclose information where required by law, regulation or legal
+				process, or where necessary to protect the rights, safety and security of
+				our users, our company or others.
 			</p>
 			<p>
-				We may also disclose information if the law requires it, or to protect the
-				rights, safety, and security of our users, the public, or Completionist.
+				We do not sell personal information to third parties or share it with data
+				brokers for advertising purposes.
 			</p>
 
-			<h2>What we do not collect</h2>
+			<h2>5. Backend Infrastructure and Data Storage</h2>
+			<p>Completionist operates its own backend API using Node.js and Express.</p>
 			<p>
-				The app does not ask for your location, contacts, photos, camera, or
-				microphone. It does not collect payment card numbers. It does not use your
-				data for advertising profiles.
+				Our backend communicates with Amazon Web Services (AWS) DynamoDB, which we
+				use to store account information, game progress, preferences and other
+				information necessary to operate the service.
+			</p>
+			<p>
+				Information may also be stored locally on your device to support
+				application functionality and maintain your login session.
+			</p>
+			<p>
+				Access tokens are stored using your device&apos;s secure keychain
+				functionality.
+			</p>
+			<p>
+				We use appropriate technical and organisational measures intended to
+				protect personal information against unauthorised access, alteration,
+				disclosure or destruction.
+			</p>
+			<p>
+				These measures include access restrictions and secure communication between
+				the application and our backend.
+			</p>
+			<p>
+				We continually review our security practices to help protect the
+				information entrusted to us.
 			</p>
 
-			<h2>Where information is stored</h2>
+			<h2>6. Data Retention</h2>
 			<p>
-				Account data, progress, and optional Steam IDs are stored on our servers
-				and, so the app can stay signed in and load your lists, in storage on your
-				device. The access token is stored in the device keychain.
+				We retain personal information only for as long as necessary to provide
+				Completionist, fulfil the purposes described in this policy, and meet
+				applicable legal obligations.
 			</p>
-			<p>Purchases are also stored by Apple or Google, and by RevenueCat, under their own policies:</p>
+
+			<h3>Account Information and Game Progress</h3>
+			<p>
+				Your account information, game progress, preferences and associated
+				personal information are retained while your account remains active.
+			</p>
+			<p>
+				When you delete your account, the associated account information and game
+				progress are permanently deleted from our active backend database.
+			</p>
+
+			<h3>Local Device Information</h3>
+			<p>
+				Information stored locally on your device, including cached game progress
+				and Steam achievement information, is cleared when you delete your account
+				or remove the application.
+			</p>
+			<p>
+				Your stored authentication token is also removed when you sign out or
+				delete your account.
+			</p>
+
+			<h3>Error Reports and Diagnostics</h3>
+			<p>
+				Diagnostic information collected through Sentry is retained in accordance
+				with our Sentry project retention settings and applicable service
+				arrangements.
+			</p>
+
+			<h3>Support Messages</h3>
+			<p>
+				Emails and support requests are retained for as long as reasonably
+				necessary to respond to your enquiry and maintain relevant support records.
+			</p>
+
+			<h3>Purchase Records</h3>
+			<p>
+				Deleting your Completionist account does not automatically delete purchase
+				records maintained by Apple, Google or RevenueCat.
+			</p>
+			<p>
+				These records are managed under the respective providers&apos; retention
+				policies and legal obligations.
+			</p>
+
+			<h2>7. Account Deletion</h2>
+			<p>
+				You can permanently delete your Completionist account through the account
+				settings within the application.
+			</p>
+			<p>When you request account deletion:</p>
+			<ul>
+				<li>Your Completionist account is permanently deleted from our backend database.</li>
+				<li>Your associated account information and game progress are deleted.</li>
+				<li>Your stored Steam ID and associated account information are deleted.</li>
+				<li>Your local application cache is cleared.</li>
+				<li>Your stored authentication token is removed.</li>
+			</ul>
+			<p>Account deletion is permanent and cannot be reversed.</p>
+			<p>
+				Certain information may remain with third-party providers, such as Apple,
+				Google and RevenueCat, where it is maintained independently for purchase
+				processing, transaction records or legal obligations.
+			</p>
+			<p>
+				To request account deletion if you cannot access the application, contact
+				us at <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.
+			</p>
+			<p>We will process legitimate deletion requests as promptly as reasonably possible.</p>
+
+			<h2>8. Your Privacy Rights</h2>
+			<p>
+				Depending on your location and applicable data protection laws, you may
+				have the right to:
+			</p>
+			<ul>
+				<li>Request access to personal information we hold about you.</li>
+				<li>Request correction of inaccurate or incomplete information.</li>
+				<li>Request deletion of your personal information.</li>
+				<li>Request restriction of certain processing activities.</li>
+				<li>Object to certain uses of your personal information.</li>
+				<li>Request a copy of your personal information where applicable.</li>
+				<li>Withdraw consent where processing is based on consent.</li>
+			</ul>
+			<p>
+				To exercise these rights, contact us using the details provided in the
+				Contact section.
+			</p>
+			<p>
+				If you are located in the United Kingdom, you may also have the right to
+				complain to the Information Commissioner&apos;s Office (ICO).
+			</p>
+			<p>
+				Website:{" "}
+				<a href="https://ico.org.uk/" target="_blank" rel="noopener noreferrer">
+					https://ico.org.uk/
+				</a>
+			</p>
+
+			<h2>9. Data Security</h2>
+			<p>
+				We take reasonable technical and organisational measures to protect your
+				personal information.
+			</p>
+			<p>
+				Our security practices are designed to prevent unauthorised access,
+				disclosure, alteration or loss of personal information.
+			</p>
+			<p>
+				However, no internet transmission or electronic storage system can be
+				guaranteed to be completely secure.
+			</p>
+			<p>
+				You are responsible for maintaining the confidentiality of your account
+				credentials and for notifying us if you believe your account has been
+				accessed without your permission.
+			</p>
+
+			<h2>10. International Data Transfers</h2>
+			<p>
+				Some of the third-party services we use may process information outside the
+				United Kingdom or European Economic Area.
+			</p>
+			<p>
+				Where personal information is transferred internationally, we take steps to
+				ensure that appropriate safeguards are in place in accordance with
+				applicable data protection laws.
+			</p>
+
+			<h2>11. Children&apos;s Privacy</h2>
+			<p>Completionist is not directed at children under the age of 13.</p>
+			<p>We do not knowingly collect personal information from children under 13.</p>
+			<p>
+				If you believe that a child has provided us with personal information,
+				please contact us so that we can investigate and take appropriate action.
+			</p>
+
+			<h2>12. Third-Party Services and Privacy Policies</h2>
+			<p>
+				Some services integrated into Completionist have their own privacy policies
+				and data protection practices.
+			</p>
+			<p>You can find further information here:</p>
 			<ul>
 				<li>
-					Apple:{" "}
-					<a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">
-						apple.com/legal/privacy
+					Google:{" "}
+					<a
+						href="https://policies.google.com/privacy"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						https://policies.google.com/privacy
 					</a>
 				</li>
 				<li>
-					Google:{" "}
-					<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
-						policies.google.com/privacy
+					Apple:{" "}
+					<a
+						href="https://www.apple.com/legal/privacy/"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						https://www.apple.com/legal/privacy/
+					</a>
+				</li>
+				<li>
+					Google Play:{" "}
+					<a
+						href="https://policies.google.com/privacy"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						https://policies.google.com/privacy
+					</a>
+				</li>
+				<li>
+					Amazon Web Services:{" "}
+					<a href="https://aws.amazon.com/privacy/" target="_blank" rel="noopener noreferrer">
+						https://aws.amazon.com/privacy/
 					</a>
 				</li>
 				<li>
 					RevenueCat:{" "}
-					<a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener noreferrer">
-						revenuecat.com/privacy
+					<a
+						href="https://www.revenuecat.com/privacy/"
+						target="_blank"
+						rel="noopener noreferrer"
+					>
+						https://www.revenuecat.com/privacy/
+					</a>
+				</li>
+				<li>
+					Sentry:{" "}
+					<a href="https://sentry.io/privacy/" target="_blank" rel="noopener noreferrer">
+						https://sentry.io/privacy/
 					</a>
 				</li>
 				<li>
@@ -226,84 +552,35 @@ const PrivacyPage: React.FC<PageProps> = () => (
 						target="_blank"
 						rel="noopener noreferrer"
 					>
-						store.steampowered.com/privacy_agreement
+						https://store.steampowered.com/privacy_agreement/
 					</a>
 				</li>
 			</ul>
-
-			<h2>How long we keep it</h2>
-			<p>We keep your account, progress, and optional Steam ID until you delete your account.</p>
 			<p>
-				On the device, cached progress, Steam achievement data, and recently opened
-				games stay until you sign out, delete your account, or delete the app.
-				Deleting the account clears the on-device cache and the keychain token.
-			</p>
-			<p>
-				We keep emails you send us for as long as we need them to handle your
-				request, and verification codes only long enough to complete verification.
-			</p>
-			<p>
-				Deleting your Completionist account does not delete the purchase record held
-				by Apple, Google, or RevenueCat. You can manage store purchases in your Apple
-				or Google account. Restoring purchases uses the store account on the device.
+				We encourage you to review these policies to understand how those services
+				handle information.
 			</p>
 
-			<h2>Your choices</h2>
-			<ul>
-				<li>
-					<strong>Access and update.</strong> Your username and email are shown in
-					Settings. You can change account details and your password in the app.
-				</li>
-				<li>
-					<strong>Steam.</strong> You can choose not to link Steam, or remove a
-					linked Steam ID.
-				</li>
-				<li>
-					<strong>Purchases.</strong> You can restore previous unlocks from
-					Settings. Store refunds are handled by Apple or Google.
-				</li>
-				<li>
-					<strong>Sign out.</strong> Signing out removes the access token from the
-					device keychain.
-				</li>
-				<li>
-					<strong>Delete your account.</strong> Settings includes Delete Account.
-					That deletes your Completionist account from our servers and clears the
-					local cache and keychain entry.
-				</li>
-			</ul>
+			<h2>13. Changes to This Privacy Policy</h2>
 			<p>
-				Depending on where you live, you may also have rights to access, correct,
-				delete, or export personal information, or to object to or restrict certain
-				processing. Contact us to use those rights. You can also complain to your
-				local data protection authority.
+				We may update this Privacy Policy from time to time to reflect changes to
+				Completionist, our services, technology or applicable legal requirements.
+			</p>
+			<p>When changes are made, we will update the effective date at the top of this page.</p>
+			<p>
+				Where significant changes affect how your personal information is handled,
+				we may provide additional notification through the application or by email.
 			</p>
 
-			<h2>Children</h2>
+			<h2>14. Contact Information</h2>
 			<p>
-				Completionist is not directed at children under 13, and we do not knowingly
-				collect personal information from children under 13. If you believe a child
-				has given us personal information, contact us and we will delete it.
+				If you have any questions about this Privacy Policy, how your information
+				is handled, or wish to exercise your privacy rights, please contact us:
 			</p>
-
-			<h2>International transfers</h2>
 			<p>
-				If you use Completionist from outside the country where our servers are
-				located, your information will be processed in that country.
-			</p>
-
-			<h2>Changes</h2>
-			<p>
-				If we change this policy, we will update the effective date. If a change
-				materially affects how we use personal information, we will provide a notice
-				in the app or by email.
-			</p>
-
-			<h2>Contact</h2>
-			<p>
-				TTECH DESIGNS LTD
+				<strong>TTECH DESIGNS LTD</strong>
 				<br />
-				167-169 Great Portland Street
+				167–169 Great Portland Street
 				<br />
 				5th Floor
 				<br />
@@ -311,11 +588,17 @@ const PrivacyPage: React.FC<PageProps> = () => (
 				<br />
 				W1W 5PF
 				<br />
+				United Kingdom
+			</p>
+			<p>
+				<strong>Email:</strong>{" "}
 				<a href={`mailto:${contactEmail}`}>{contactEmail}</a>
 			</p>
 			<p>
-				To ask a privacy question or request deletion if you cannot use the in-app
-				control, email us at the address above.
+				Website:{" "}
+				<a href="https://completionist.co/" target="_blank" rel="noopener noreferrer">
+					https://completionist.co/
+				</a>
 			</p>
 		</article>
 		<SiteFooter />
